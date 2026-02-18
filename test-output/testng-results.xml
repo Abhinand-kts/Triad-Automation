@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="13" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-13T21:36:04 IST" name="Suite" finished-at="2026-02-13T21:37:24 IST" duration-ms="80170">
+    <groups>
+    </groups>
+    <test started-at="2026-02-13T21:36:04 IST" name="Test" finished-at="2026-02-13T21:37:24 IST" duration-ms="80170">
+      <class name="Jiffy.TriadAutomation.FinancialinfoTest">
+        <test-method signature="financialinfo()[pri:0, instance:Jiffy.TriadAutomation.FinancialinfoTest@44c03695]" started-at="2026-02-13T21:36:59 IST" name="financialinfo" finished-at="2026-02-13T21:37:02 IST" duration-ms="3276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- financialinfo -->
+      </class> <!-- Jiffy.TriadAutomation.FinancialinfoTest -->
+      <class name="Jiffy.TriadAutomation.FundingTest">
+        <test-method signature="funding()[pri:0, instance:Jiffy.TriadAutomation.FundingTest@dd05255]" started-at="2026-02-13T21:37:04 IST" name="funding" finished-at="2026-02-13T21:37:07 IST" duration-ms="2928" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- funding -->
+      </class> <!-- Jiffy.TriadAutomation.FundingTest -->
+      <class name="Jiffy.TriadAutomation.PersonalinfoTest">
+        <test-method signature="Personalinfo()[pri:0, instance:Jiffy.TriadAutomation.PersonalinfoTest@815b41f]" started-at="2026-02-13T21:36:44 IST" name="Personalinfo" finished-at="2026-02-13T21:36:50 IST" duration-ms="6395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Personalinfo -->
+      </class> <!-- Jiffy.TriadAutomation.PersonalinfoTest -->
+      <class name="Jiffy.TriadAutomation.SearchClientPageTest">
+        <test-method signature="SearchClient()[pri:0, instance:Jiffy.TriadAutomation.SearchClientPageTest@7586beff]" started-at="2026-02-13T21:36:12 IST" name="SearchClient" finished-at="2026-02-13T21:36:21 IST" duration-ms="9744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchClient -->
+      </class> <!-- Jiffy.TriadAutomation.SearchClientPageTest -->
+      <class name="Jiffy.TriadAutomation.DocumentTest">
+        <test-method signature="document()[pri:0, instance:Jiffy.TriadAutomation.DocumentTest@1f2586d6]" started-at="2026-02-13T21:37:14 IST" name="document" finished-at="2026-02-13T21:37:24 IST" duration-ms="10472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- document -->
+      </class> <!-- Jiffy.TriadAutomation.DocumentTest -->
+      <class name="Jiffy.TriadAutomation.AffiliationinfoTest">
+        <test-method signature="affilationinfo()[pri:0, instance:Jiffy.TriadAutomation.AffiliationinfoTest@6150c3ec]" started-at="2026-02-13T21:36:58 IST" name="affilationinfo" finished-at="2026-02-13T21:36:59 IST" duration-ms="812" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- affilationinfo -->
+      </class> <!-- Jiffy.TriadAutomation.AffiliationinfoTest -->
+      <class name="Jiffy.TriadAutomation.EmploymentinfoTest">
+        <test-method signature="employmentinfo()[pri:0, instance:Jiffy.TriadAutomation.EmploymentinfoTest@1573f9fc]" started-at="2026-02-13T21:36:57 IST" name="employmentinfo" finished-at="2026-02-13T21:36:58 IST" duration-ms="1343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employmentinfo -->
+      </class> <!-- Jiffy.TriadAutomation.EmploymentinfoTest -->
+      <class name="Jiffy.TriadAutomation.ContactinfoTest">
+        <test-method signature="contactinfo()[pri:0, instance:Jiffy.TriadAutomation.ContactinfoTest@5542c4ed]" started-at="2026-02-13T21:36:50 IST" name="contactinfo" finished-at="2026-02-13T21:36:57 IST" duration-ms="6211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- contactinfo -->
+      </class> <!-- Jiffy.TriadAutomation.ContactinfoTest -->
+      <class name="Jiffy.TriadAutomation.MultiAccountPageTest">
+        <test-method signature="MultiAccount()[pri:0, instance:Jiffy.TriadAutomation.MultiAccountPageTest@3b69e7d1]" started-at="2026-02-13T21:36:21 IST" name="MultiAccount" finished-at="2026-02-13T21:36:44 IST" duration-ms="22642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MultiAccount -->
+      </class> <!-- Jiffy.TriadAutomation.MultiAccountPageTest -->
+      <class name="Jiffy.TriadAutomation.TrustedContactTest">
+        <test-method signature="trustedContact()[pri:0, instance:Jiffy.TriadAutomation.TrustedContactTest@6a78afa0]" started-at="2026-02-13T21:37:07 IST" name="trustedContact" finished-at="2026-02-13T21:37:10 IST" duration-ms="2370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- trustedContact -->
+      </class> <!-- Jiffy.TriadAutomation.TrustedContactTest -->
+      <class name="Jiffy.TriadAutomation.SuitabilityinfoTest">
+        <test-method signature="suitabilityinfo()[pri:0, instance:Jiffy.TriadAutomation.SuitabilityinfoTest@7e6f74c]" started-at="2026-02-13T21:37:02 IST" name="suitabilityinfo" finished-at="2026-02-13T21:37:04 IST" duration-ms="2232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- suitabilityinfo -->
+      </class> <!-- Jiffy.TriadAutomation.SuitabilityinfoTest -->
+      <class name="Jiffy.TriadAutomation.LoginPageTest">
+        <test-method is-config="true" signature="LandOnApplication()[pri:0, instance:Jiffy.TriadAutomation.LoginPageTest@2d1ef81a]" started-at="2026-02-13T21:35:57 IST" name="LandOnApplication" finished-at="2026-02-13T21:36:04 IST" duration-ms="6613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LandOnApplication -->
+        <test-method signature="LoginToApp()[pri:0, instance:Jiffy.TriadAutomation.LoginPageTest@2d1ef81a]" started-at="2026-02-13T21:36:04 IST" name="LoginToApp" finished-at="2026-02-13T21:36:12 IST" duration-ms="7408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginToApp -->
+      </class> <!-- Jiffy.TriadAutomation.LoginPageTest -->
+      <class name="Jiffy.TriadAutomation.FeesTest">
+        <test-method signature="fees()[pri:0, instance:Jiffy.TriadAutomation.FeesTest@2f4948e4]" started-at="2026-02-13T21:37:10 IST" name="fees" finished-at="2026-02-13T21:37:14 IST" duration-ms="4015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fees -->
+      </class> <!-- Jiffy.TriadAutomation.FeesTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

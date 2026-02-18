@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Suite" class="navigator-link">
+              <span class="suite-name border-passed">Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
+                    <span>C:\Users\Abhinand\eclipse-workspace\TriadAutomation\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">13 methods,   13 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.LoginPageTest" class="method navigator-link" hash-for-method="LoginToApp">LoginToApp</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.MultiAccountPageTest" class="method navigator-link" hash-for-method="MultiAccount">MultiAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.PersonalinfoTest" class="method navigator-link" hash-for-method="Personalinfo">Personalinfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.SearchClientPageTest" class="method navigator-link" hash-for-method="SearchClient">SearchClient</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.AffiliationinfoTest" class="method navigator-link" hash-for-method="affilationinfo">affilationinfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.ContactinfoTest" class="method navigator-link" hash-for-method="contactinfo">contactinfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.DocumentTest" class="method navigator-link" hash-for-method="document">document</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.EmploymentinfoTest" class="method navigator-link" hash-for-method="employmentinfo">employmentinfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.FeesTest" class="method navigator-link" hash-for-method="fees">fees</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.FinancialinfoTest" class="method navigator-link" hash-for-method="financialinfo">financialinfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.FundingTest" class="method navigator-link" hash-for-method="funding">funding</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.SuitabilityinfoTest" class="method navigator-link" hash-for-method="suitabilityinfo">suitabilityinfo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Jiffy.TriadAutomation.TrustedContactTest" class="method navigator-link" hash-for-method="trustedContact">trustedContact</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.MultiAccountPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="MultiAccount">
+                  </a> <!-- MultiAccount -->
+                  <span class="method-name">MultiAccount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.FinancialinfoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="financialinfo">
+                  </a> <!-- financialinfo -->
+                  <span class="method-name">financialinfo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.PersonalinfoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="Personalinfo">
+                  </a> <!-- Personalinfo -->
+                  <span class="method-name">Personalinfo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.LoginPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="LoginToApp">
+                  </a> <!-- LoginToApp -->
+                  <span class="method-name">LoginToApp</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.TrustedContactTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="trustedContact">
+                  </a> <!-- trustedContact -->
+                  <span class="method-name">trustedContact</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.AffiliationinfoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="affilationinfo">
+                  </a> <!-- affilationinfo -->
+                  <span class="method-name">affilationinfo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.ContactinfoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="contactinfo">
+                  </a> <!-- contactinfo -->
+                  <span class="method-name">contactinfo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.SuitabilityinfoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="suitabilityinfo">
+                  </a> <!-- suitabilityinfo -->
+                  <span class="method-name">suitabilityinfo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.SearchClientPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="SearchClient">
+                  </a> <!-- SearchClient -->
+                  <span class="method-name">SearchClient</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.FeesTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="fees">
+                  </a> <!-- fees -->
+                  <span class="method-name">fees</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.EmploymentinfoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="employmentinfo">
+                  </a> <!-- employmentinfo -->
+                  <span class="method-name">employmentinfo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.DocumentTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="document">
+                  </a> <!-- document -->
+                  <span class="method-name">document</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Jiffy.TriadAutomation.FundingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="funding">
+                  </a> <!-- funding -->
+                  <span class="method-name">funding</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+        </div> <!-- panel Suite -->
+        <div panel-name="test-xml-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\Abhinand\eclipse-workspace\TriadAutomation\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;Jiffy.TriadAutomation.Listeners.Listener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.LoginPageTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.SearchClientPageTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.MultiAccountPageTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.PersonalinfoTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.ContactinfoTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.EmploymentinfoTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.AffiliationinfoTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.FinancialinfoTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.SuitabilityinfoTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.FundingTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.TrustedContactTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.FeesTest&quot;/&gt;
+      &lt;class name=&quot;Jiffy.TriadAutomation.DocumentTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test --&gt;
+&lt;/suite&gt; &lt;!-- Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Test (13 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Suite');
+function tableData_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(13);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'MultiAccount')
+data.setCell(0, 2, 'Jiffy.TriadAutomation.MultiAccountPageTest')
+data.setCell(0, 3, 22642);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'document')
+data.setCell(1, 2, 'Jiffy.TriadAutomation.DocumentTest')
+data.setCell(1, 3, 10472);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'SearchClient')
+data.setCell(2, 2, 'Jiffy.TriadAutomation.SearchClientPageTest')
+data.setCell(2, 3, 9744);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'LoginToApp')
+data.setCell(3, 2, 'Jiffy.TriadAutomation.LoginPageTest')
+data.setCell(3, 3, 7408);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'Personalinfo')
+data.setCell(4, 2, 'Jiffy.TriadAutomation.PersonalinfoTest')
+data.setCell(4, 3, 6395);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'contactinfo')
+data.setCell(5, 2, 'Jiffy.TriadAutomation.ContactinfoTest')
+data.setCell(5, 3, 6211);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'fees')
+data.setCell(6, 2, 'Jiffy.TriadAutomation.FeesTest')
+data.setCell(6, 3, 4015);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'financialinfo')
+data.setCell(7, 2, 'Jiffy.TriadAutomation.FinancialinfoTest')
+data.setCell(7, 3, 3276);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'funding')
+data.setCell(8, 2, 'Jiffy.TriadAutomation.FundingTest')
+data.setCell(8, 3, 2928);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'trustedContact')
+data.setCell(9, 2, 'Jiffy.TriadAutomation.TrustedContactTest')
+data.setCell(9, 3, 2370);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'suitabilityinfo')
+data.setCell(10, 2, 'Jiffy.TriadAutomation.SuitabilityinfoTest')
+data.setCell(10, 3, 2232);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'employmentinfo')
+data.setCell(11, 2, 'Jiffy.TriadAutomation.EmploymentinfoTest')
+data.setCell(11, 3, 1343);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'affilationinfo')
+data.setCell(12, 2, 'Jiffy.TriadAutomation.AffiliationinfoTest')
+data.setCell(12, 3, 812);
+window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Suite">
+              </div> <!-- times-div-Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">12 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.SearchClientPageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.MultiAccountPageTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.FinancialinfoTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.FeesTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.EmploymentinfoTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.PersonalinfoTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.DocumentTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.TrustedContactTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.AffiliationinfoTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.ContactinfoTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.SuitabilityinfoTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">Jiffy.TriadAutomation.FundingTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">LandOnApplication</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.LoginPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">LandOnApplication</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+              <div class="test-method">
+                <span class="method-name">LoginToApp</span>
+                <span class="method-start">6901 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.SearchClientPageTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">SearchClient</span>
+                <span class="method-start">14318 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.MultiAccountPageTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">MultiAccount</span>
+                <span class="method-start">24065 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.PersonalinfoTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">Personalinfo</span>
+                <span class="method-start">46709 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.ContactinfoTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">contactinfo</span>
+                <span class="method-start">53106 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.EmploymentinfoTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">employmentinfo</span>
+                <span class="method-start">59320 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.AffiliationinfoTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">affilationinfo</span>
+                <span class="method-start">60666 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.FinancialinfoTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">financialinfo</span>
+                <span class="method-start">61480 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.SuitabilityinfoTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">suitabilityinfo</span>
+                <span class="method-start">64759 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.FundingTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">funding</span>
+                <span class="method-start">66993 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.TrustedContactTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">trustedContact</span>
+                <span class="method-start">69923 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.FeesTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">fees</span>
+                <span class="method-start">72295 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Jiffy.TriadAutomation.DocumentTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">document</span>
+                <span class="method-start">76312 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <listeners>
+        <listener class-name="Jiffy.TriadAutomation.Listeners.Listener"/>
+    </listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Jiffy.TriadAutomation.LoginPageTest"/>
+      <class name="Jiffy.TriadAutomation.SearchClientPageTest"/>
+      <class name="Jiffy.TriadAutomation.MultiAccountPageTest"/>
+      <class name="Jiffy.TriadAutomation.PersonalinfoTest"/>
+      <class name="Jiffy.TriadAutomation.ContactinfoTest"/>
+      <class name="Jiffy.TriadAutomation.EmploymentinfoTest"/>
+      <class name="Jiffy.TriadAutomation.AffiliationinfoTest"/>
+      <class name="Jiffy.TriadAutomation.FinancialinfoTest"/>
+      <class name="Jiffy.TriadAutomation.SuitabilityinfoTest"/>
+      <class name="Jiffy.TriadAutomation.FundingTest"/>
+      <class name="Jiffy.TriadAutomation.TrustedContactTest"/>
+      <class name="Jiffy.TriadAutomation.FeesTest"/>
+      <class name="Jiffy.TriadAutomation.DocumentTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
